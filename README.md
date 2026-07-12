@@ -121,7 +121,6 @@ npx playwright codegen --save-storage=playwright/.auth/user.json https://communi
 ```
 
 Login once and close the browser.
-
 The authentication state will be reused by all tests.
 
 ---
@@ -136,11 +135,15 @@ npm test
 
 ---
 
-## Run Use Case 1
+## Run Use Case 1 Pass all test cases 
 
 ```bash
 npm run test:uc1
 ```
+
+output photo for use case 1 
+
+![alt text](output1-1.jpeg)
 
 ---
 
@@ -150,6 +153,16 @@ npm run test:uc1
 npm run test:uc2
 ```
 
+output photo for use case 2 :
+
+
+![alt text](output2.jpeg)
+
+
+
+
+
+![alt text](<Screenshot (299).png>)
 ---
 
 ## Run in Headed Mode
@@ -218,7 +231,7 @@ tests/use-case-2/form-rules-builder.spec.js
 
 ### Scenario
 
-Create a Form, configure two text boxes, create rules, and save the form.
+Create a Form, configure two text boxes manually , create rules, and save the form.
 
 ### Tags
 

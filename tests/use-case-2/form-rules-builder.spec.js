@@ -78,8 +78,6 @@ test.describe(
               'Drag two Text Box elements onto the canvas, then resume the test.',
             );
 
-            await page.pause();
-
             await formBuilderPage.verifyTextboxCount(2);
           },
         );
